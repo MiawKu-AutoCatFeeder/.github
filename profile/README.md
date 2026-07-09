@@ -35,8 +35,8 @@ Untuk melihat laporan lengkap dan bagaimana alat ini bekerja secara langsung, si
 
 | Jenis Dokumen | Tautan Akses |
 | :--- | :--- |
-| 📑 **Laporan Lengkap (PDF)** | [Buka di Google Drive](#masukkan-link-drive-disini) |
-| 🎥 **Video Demo Alat** | [Tonton di YouTube](#masukkan-link-youtube-disini) |
+| 📑 **Laporan Lengkap (PDF)** | [Buka di Google Drive](https://drive.google.com/drive/folders/17kntb-wy-H7TnpwKfuKFswaw1Cz2Y0tv?usp=sharing) |
+| 🎥 **Video Demo Alat** | [Tonton di YouTube](https://drive.google.com/drive/folders/17kntb-wy-H7TnpwKfuKFswaw1Cz2Y0tv?usp=sharing) |
 
 *(Klik tautan di atas untuk diarahkan ke dokumen terkait)*
 
