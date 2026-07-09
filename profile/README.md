@@ -35,8 +35,8 @@ Untuk melihat laporan lengkap dan bagaimana alat ini bekerja secara langsung, si
 
 | Jenis Dokumen | Tautan Akses |
 | :--- | :--- |
-| 📑 **Laporan Lengkap (PDF)** | [Buka di Google Drive](https://drive.google.com/drive/folders/17kntb-wy-H7TnpwKfuKFswaw1Cz2Y0tv?usp=sharing) |
-| 🎥 **Video Demo Alat** | [Tonton di YouTube](https://drive.google.com/drive/folders/17kntb-wy-H7TnpwKfuKFswaw1Cz2Y0tv?usp=sharing) |
+| 📑 **Laporan Lengkap (PDF)** | [Buka di Google Drive](https://drive.google.com/drive/folders/17kntb-wy-H7TnpwKfuKFswaw1Cz2Y0tv?usp=sharing) |<img width="100" height="100" alt="qr drive" src="https://github.com/user-attachments/assets/7261e41d-c0a7-4849-b006-042bb63b1aa6" />
+| 🎥 **Video Demo Alat** | [Tonton di YouTube](https://youtube.com/shorts/r6RG69kHrRA?si=ObUBzpZtFQGGts1R) |<img width="100" height="100" alt="qr yt" src="https://github.com/user-attachments/assets/f3e18157-09de-4ecf-a60a-3579e4f45a9c" />
 
 *(Klik tautan di atas untuk diarahkan ke dokumen terkait)*
 
