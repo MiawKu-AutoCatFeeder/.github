@@ -20,8 +20,8 @@ MiawKu adalah sistem pakan kucing otomatis berbasis Internet of Things (IoT). Pr
 
 ### Hardware
 * **Microcontroller:** ESP32
-* **Sensor:** Load Cell / Weight Sensor
-* **Actuator:** Servo Motor *(Sesuaikan jika pakai komponen lain)*
+* **Sensor:** Load Cell 1 kg + HX711, Load Cell 5 kg + HX711, Ultrasonic Sensor HC-SR04, RTC DS3231, Bluetooth Tag / BLE
+* **Actuator:** Servo Motor 
 
 ### Software & Cloud
 * **Mobile App:** Flutter (Dart)
@@ -35,8 +35,8 @@ Untuk melihat laporan lengkap dan bagaimana alat ini bekerja secara langsung, si
 
 | Jenis Dokumen | Tautan Akses |
 | :--- | :--- |
-| 📑 **Laporan Lengkap (PDF)** | [Buka di Google Drive](https://drive.google.com/drive/folders/17kntb-wy-H7TnpwKfuKFswaw1Cz2Y0tv?usp=sharing) |<img width="100" height="100" alt="qr drive" src="https://github.com/user-attachments/assets/7261e41d-c0a7-4849-b006-042bb63b1aa6" />
-| 🎥 **Video Demo Alat** | [Tonton di YouTube](https://youtube.com/shorts/r6RG69kHrRA?si=ObUBzpZtFQGGts1R) |<img width="100" height="100" alt="qr yt" src="https://github.com/user-attachments/assets/f3e18157-09de-4ecf-a60a-3579e4f45a9c" />
+| 📑 **Laporan Lengkap (PDF)** | [Buka di Google Drive](https://drive.google.com/drive/folders/17kntb-wy-H7TnpwKfuKFswaw1Cz2Y0tv?usp=sharing) |
+| 🎥 **Video Demo Alat** | [Tonton di YouTube](https://youtube.com/shorts/r6RG69kHrRA?si=ObUBzpZtFQGGts1R) |
 
 *(Klik tautan di atas untuk diarahkan ke dokumen terkait)*
 
@@ -45,7 +45,7 @@ Untuk melihat laporan lengkap dan bagaimana alat ini bekerja secara langsung, si
 ## 🚀 Cara Setup & Instalasi
 
 ### 1. Hardware (ESP32)
-1. Buka folder `arduino_code` (sesuaikan dengan nama folder lu).
+1. Buka folder `miawku-esp32`.
 2. Konfigurasi kredensial WiFi dan API Key Firebase pada file `.ino`.
 3. *Flash* kode ke ESP32 menggunakan Arduino IDE atau PlatformIO.
 
